@@ -1,0 +1,9 @@
+# Pliki symulacji i waveforms
+*.vcd
+*.ghw
+*.cf
+
+# Pliki tymczasowe edytorów/systemu
+.vscode/
+*.swp
+.DS_Store
